@@ -16,7 +16,7 @@
 
 # 👨‍💻 About Me
 
-🎓 3rd Year **Software Engineering Student**  
+🎓 4th Year **Software Engineering Student**  
 💻 **Full Stack Web Developer**  
 🌍 Based in **Ethiopia**  
 🚀 Passionate about **modern web apps** and learning **advanced full-stack development**  
