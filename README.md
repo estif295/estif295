@@ -1,7 +1,7 @@
 
-<!-- ===================================================== -->
-<!--                  ESTIFANOS SHAMBEL                    -->
-<!-- ===================================================== -->
+<!-- ================================================== -->
+<!--              ESTIFANOS SHAMBEL                     -->
+<!-- ================================================== -->
 
 # Hi, I'm Estifanos Shambel 👋
 
@@ -13,7 +13,7 @@
 
 I am a 4th-year Software Engineering student from Debre Birhan, Ethiopia, and a passionate Full Stack Developer with a strong interest in building modern, scalable, and user-friendly web applications.
 
-I enjoy building responsive websites, scalable web applications, and experimenting with new tools and technologies. My focus is on writing clean, efficient, and maintainable code while developing user-friendly solutions.
+I enjoy building responsive websites, developing REST APIs, designing databases, and experimenting with new technologies. My focus is on writing clean, efficient, and maintainable code while developing user-friendly solutions.
 
 I'm always eager to learn, collaborate, and grow with the developer community.
 
@@ -22,7 +22,12 @@ I'm always eager to learn, collaborate, and grow with the developer community.
 ## Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=js,ts,java,python,cpp,mysql"/>
+<img src="https://img.shields.io/badge/Python-000000?style=flat&logo=python&logoColor=3776AB"/>
+<img src="https://img.shields.io/badge/Java-000000?style=flat&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/C%2B%2B-000000?style=flat&logo=cplusplus&logoColor=00599C"/>
+<img src="https://img.shields.io/badge/JavaScript-000000?style=flat&logo=javascript&logoColor=F7DF1E"/>
+<img src="https://img.shields.io/badge/SQL-000000?style=flat&logo=mysql&logoColor=4479A1"/>
+<img src="https://img.shields.io/badge/PHP-000000?style=flat&logo=php&logoColor=777BB4"/>
 </p>
 
 ---
@@ -30,7 +35,12 @@ I'm always eager to learn, collaborate, and grow with the developer community.
 ## Frontend Technologies
 
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap"/>
+<img src="https://img.shields.io/badge/JavaScript-000000?style=flat&logo=javascript&logoColor=F7DF1E"/>
+<img src="https://img.shields.io/badge/TypeScript-000000?style=flat&logo=typescript&logoColor=3178C6"/>
+<img src="https://img.shields.io/badge/React-000000?style=flat&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white"/>
+<img src="https://img.shields.io/badge/Angular-000000?style=flat&logo=angular&logoColor=DD0031"/>
+<img src="https://img.shields.io/badge/Tailwind_CSS-000000?style=flat&logo=tailwindcss&logoColor=06B6D4"/>
 </p>
 
 ---
@@ -38,7 +48,10 @@ I'm always eager to learn, collaborate, and grow with the developer community.
 ## Backend Technologies
 
 <p>
-<img src="https://skillicons.dev/icons?i=nodejs,express"/>
+<img src="https://img.shields.io/badge/Node.js-000000?style=flat&logo=nodedotjs&logoColor=339933"/>
+<img src="https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white"/>
+<img src="https://img.shields.io/badge/Spring_Boot-000000?style=flat&logo=springboot&logoColor=6DB33F"/>
+<img src="https://img.shields.io/badge/Laravel-000000?style=flat&logo=laravel&logoColor=FF2D20"/>
 </p>
 
 ---
@@ -46,7 +59,11 @@ I'm always eager to learn, collaborate, and grow with the developer community.
 ## Databases
 
 <p>
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,prisma"/>
+<img src="https://img.shields.io/badge/MongoDB-000000?style=flat&logo=mongodb&logoColor=47A248"/>
+<img src="https://img.shields.io/badge/SQLite-000000?style=flat&logo=sqlite&logoColor=003B57"/>
+<img src="https://img.shields.io/badge/PostgreSQL-000000?style=flat&logo=postgresql&logoColor=4169E1"/>
+<img src="https://img.shields.io/badge/MySQL-000000?style=flat&logo=mysql&logoColor=4479A1"/>
+<img src="https://img.shields.io/badge/Prisma-000000?style=flat&logo=prisma&logoColor=white"/>
 </p>
 
 ---
@@ -54,7 +71,11 @@ I'm always eager to learn, collaborate, and grow with the developer community.
 ## Deployment & Version Control
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,netlify,supabase"/>
+<img src="https://img.shields.io/badge/Git-000000?style=flat&logo=git&logoColor=F05032"/>
+<img src="https://img.shields.io/badge/GitHub-000000?style=flat&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Netlify-000000?style=flat&logo=netlify&logoColor=00C7B7"/>
+<img src="https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white"/>
+<img src="https://img.shields.io/badge/Supabase-000000?style=flat&logo=supabase&logoColor=3FCF8E"/>
 </p>
 
 ---
@@ -62,7 +83,7 @@ I'm always eager to learn, collaborate, and grow with the developer community.
 ## Design Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=figma"/>
+<img src="https://img.shields.io/badge/Canva-000000?style=flat&logo=canva&logoColor=00C4CC"/>
 </p>
 
 ---
@@ -72,29 +93,37 @@ I'm always eager to learn, collaborate, and grow with the developer community.
 - 🌐 Responsive Web Applications
 - ⚛️ React Applications
 - 🎨 Modern UI Development
+- 💻 Interactive Web Interfaces
 
 ---
 
 ## Full Stack Projects
 
 ### 🚜 EthioMachinery
+
 Heavy Equipment Rental & Operations Platform.
 
 **Technologies:** Next.js, TypeScript, Node.js, Express, PostgreSQL, Prisma, Redis.
 
-[View Repository](https://github.com/HeavyEquipmentRentalTeam/Ethiomachinery)
+[View Project](https://github.com/HeavyEquipmentRentalTeam/Ethiomachinery)
 
 ### 🎓 Student Appeal & Grievance Management System
+
 A web-based platform for managing student appeals, grievances, cases, and supporting evidence.
 
 **Technologies:** TypeScript, Node.js, Express, PostgreSQL, Prisma, Supabase.
 
 ### 🧪 Cypress Automation
-Automated testing project for web applications using Cypress and Cucumber.
+
+An automated testing project focused on browser testing and end-to-end test scenarios.
 
 **Technologies:** Cypress, JavaScript, TypeScript, Cucumber, Mochawesome.
 
-[Explore All My Repositories](https://github.com/estif295?tab=repositories)
+<p>
+<a href="https://github.com/estif295?tab=repositories">
+<img src="https://img.shields.io/badge/Explore_All_Repositories-000000?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+</p>
 
 ---
 
