@@ -101,11 +101,13 @@ I'm always eager to learn, collaborate, and grow with the developer community.
 
 ### 🚜 EthioMachinery
 
-Heavy Equipment Rental & Operations Platform.
+**Heavy Equipment Rental & Operations Platform**
+
+A platform for managing heavy equipment rentals, organizations, branches, customers, bookings, and fleet operations.
 
 **Technologies:** Next.js, TypeScript, Node.js, Express, PostgreSQL, Prisma, Redis.
 
-[View Project](https://github.com/HeavyEquipmentRentalTeam/Ethiomachinery)
+[![View Project](https://img.shields.io/badge/View_Project-181717?style=flat&logo=github)](https://github.com/HeavyEquipmentRentalTeam/Ethiomachinery)
 
 ### 🎓 Student Appeal & Grievance Management System
 
@@ -119,37 +121,58 @@ An automated testing project focused on browser testing and end-to-end test scen
 
 **Technologies:** Cypress, JavaScript, TypeScript, Cucumber, Mochawesome.
 
+[![Explore All Projects](https://img.shields.io/badge/Explore_All_Repositories-181717?style=flat&logo=github)](https://github.com/estif295?tab=repositories)
+
+---
+
+## 📌 Featured / Pinned Projects
+
+<table>
+<tr>
+<td width="50%">
+<h3>🚜 EthioMachinery</h3>
+<p>Heavy Equipment Rental & Operations Platform.</p>
 <p>
-<a href="https://github.com/estif295?tab=repositories">
-<img src="https://img.shields.io/badge/Explore_All_Repositories-000000?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<img src="https://img.shields.io/badge/Next.js-black?style=flat&logo=next.js"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white"/>
 </p>
+<a href="https://github.com/HeavyEquipmentRentalTeam/Ethiomachinery">View Repository →</a>
+</td>
+<td width="50%">
+<h3>💻 More Projects</h3>
+<p>Explore my other frontend, backend, and full-stack development projects.</p>
+<a href="https://github.com/estif295?tab=repositories">View All Repositories →</a>
+</td>
+</tr>
+</table>
 
 ---
 
-## 📌 Pinned Projects
-
-<p align="center">
-<a href="https://github.com/HeavyEquipmentRentalTeam/Ethiomachinery">
-<img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=HeavyEquipmentRentalTeam&repo=Ethiomachinery&theme=dark&hide_border=true"/>
-</a>
-<a href="https://github.com/estif295?tab=repositories">
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=estif295&show_icons=true&theme=dark&hide_border=true"/>
-</a>
-</p>
-
----
-
-## GitHub Stats
+## 📊 GitHub Stats
 
 <p align="center">
 <img width="48%" src="https://github-readme-stats.vercel.app/api?username=estif295&show_icons=true&theme=dark&hide_border=true&include_all_commits=true"/>
 <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=estif295&theme=dark&hide_border=true"/>
 </p>
 
+---
+
+## 📈 Contribution Activity
+
 <p align="center">
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=estif295&layout=compact&theme=dark&hide_border=true&langs_count=8"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=estif295&bg_color=0d1117&color=36BCF7&line=36BCF7&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity"/>
 </p>
+
+---
+
+## 🏆 GitHub Trophies
+
+<p align="center">
+<img src="https://github-profile-trophy.vercel.app/?username=estif295&theme=darkhub&no-frame=true&no-bg=true&margin-w=5&row=1&column=6"/>
+</p>
+
+---
 
 ## 🔗 Connect With Me
 
@@ -159,6 +182,7 @@ An automated testing project focused on browser testing and end-to-end test scen
 
 Feel free to reach out for collaboration, internships, freelance opportunities, or interesting software development projects!
 
+---
 
 <p align="center">
 <b>Keep Learning | Keep Building | Keep Growing 🚀</b>
