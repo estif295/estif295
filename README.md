@@ -151,24 +151,6 @@ An automated testing project focused on browser testing and end-to-end test scen
 <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=estif295&layout=compact&theme=dark&hide_border=true&langs_count=8"/>
 </p>
 
----
-
-## 📈 Contribution Activity
-
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=estif295&bg_color=0d1117&color=36BCF7&line=36BCF7&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity"/>
-</p>
-
----
-
-## 🏆 GitHub Trophies
-
-<p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=estif295&theme=darkhub&no-frame=true&no-bg=true&margin-w=5&row=1&column=6"/>
-</p>
-
----
-
 ## 🔗 Connect With Me
 
 - 📍 **Location:** Debre Birhan, Ethiopia 🇪🇹
@@ -177,7 +159,6 @@ An automated testing project focused on browser testing and end-to-end test scen
 
 Feel free to reach out for collaboration, internships, freelance opportunities, or interesting software development projects!
 
----
 
 <p align="center">
 <b>Keep Learning | Keep Building | Keep Growing 🚀</b>
