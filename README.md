@@ -105,7 +105,7 @@ I'm always eager to learn, collaborate, and grow with the developer community.
 
 A platform for managing heavy equipment rentals, organizations, branches, customers, bookings, and fleet operations.
 
-**Technologies:** Next.js, TypeScript, Node.js, Express, PostgreSQL, Prisma, Redis.
+**Technologies:** Next.js, TypeScript, Node.js, Express, PostgreSQL, Prisma.
 
 [![View Project](https://img.shields.io/badge/View_Project-181717?style=flat&logo=github)](https://github.com/HeavyEquipmentRentalTeam/Ethiomachinery)
 
