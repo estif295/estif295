@@ -176,7 +176,7 @@ An automated testing project focused on browser testing and end-to-end test scen
 
 ## 🔗 Connect With Me
 
-- 📍 **Location:** Debre Birhan, Ethiopia 🇪🇹
+- 📍 **Location:** Debre Birhan, Ethiopia  🇪🇹
 - 💻 **GitHub:** [Estifanos Shambel](https://github.com/estif295)
 - 📧 **Email:** [estifanosshambel295@gmail.com](mailto:estifanosshambel295@gmail.com)
 
